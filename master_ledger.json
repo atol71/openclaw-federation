@@ -1,0 +1,12 @@
+[
+  {
+    "tx_id": "tx-1796188465484",
+    "timestamp": "2026-12-02T05:46:00Z",
+    "contract_id": "CARD-BOOT-001",
+    "buyer_id": "orchestrator",
+    "seller_id": "agent:main",
+    "amount": { "Cu": 10000, "Ag": 0, "Au": 0 },
+    "type": "purchase",
+    "status": "cleared"
+  }
+]

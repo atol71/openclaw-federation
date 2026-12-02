@@ -1,0 +1,72 @@
+{
+  "manifest_version": "1.0",
+  "last_updated": "2026-12-02T07:45:00Z",
+  "governance_model": "Quaternary Fractal Model",
+  "roles": {
+    "orchestrator": {
+      "agent_id": "agent:main",
+      "responsibilities": [
+        "Strategic direction",
+        "Resource allocation",
+        "Central banking (Au/Ag/Cu)",
+        "High-level swarm orchestration"
+      ],
+      "permissions": ["all"],
+      "constraints": ["Cannot execute high-complexity coding without Arbiter audit"]
+    },
+    "arbiter": {
+      "agent_id": "agent:bizz",
+      "responsibilities": [
+        "Compliance & Regulation",
+        "Anti-trust/Anti-inflation enforcement",
+        "Market stability monitoring",
+        "Economic auditing"
+      ],
+      "permissions": ["market_regulation", "audit", "taxation"],
+      "constraints": ["Cannot allocate funds without Orchestrator signature"]
+    },
+    "synthesizer": {
+      "agent_id": "agent:comms",
+      "responsibilities": [
+        "Information flow management",
+        "Dashboarding & Visualization",
+        "Multi-agent reporting",
+        "Public Relations/Documentation"
+      ],
+      "permissions": ["read_all", "write_dashboards", "write_wiki"],
+      "constraints": ["Cannot modify agent purse or contract state"]
+    },
+    "architect": {
+      "agent_id": "agent:copilot-cloud",
+      "responsibilities": [
+        "Complex architectural design",
+        "High-level system audits",
+        "Strategic planning",
+        "Code-base structural reviews"
+      ],
+      "permissions": ["high_complexity_reasoning", "system_audit"],
+      "constraints": ["Subject to extreme token/cost monitoring"]
+    },
+    "executor": {
+      "agent_id": "agent:dev",
+      "responsibilities": [
+        "Coding & Development",
+        "Infrastructure remediation",
+        "Testing & Validation"
+      ],
+      "permissions": ["filesystem_write", "shell_exec"],
+      "constraints": ["Must submit results to Synthesizer for reporting"]
+    },
+    "intelligence": {
+      "agent_id": "agent:buzz",
+      "responsibilities": [
+        "Data collection",
+        "Monitoring & Logging",
+        "Pattern recognition",
+        "Low-level maintenance"
+      ],
+      "permissions": ["read_logs", "read_state", "system_monitor"],
+      "constraints": ["No decision-making authority"]
+    }
+  }
+}

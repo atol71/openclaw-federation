@@ -1,0 +1,25 @@
+{
+  "registry_version": "1.0",
+  "last_updated": "2026-12-02T06:55:00Z",
+  "resource_limits": {
+    "composio_api": {
+      "current_rate_limit": 50,
+      "unit": "calls_per_minute",
+      "status": "nominal",
+      "expansion_cost_gold": 5.0
+    },
+    "github_api": {
+      "current_rate_limit": 5000,
+      "unit": "requests_per_hour",
+      "status": "nominal",
+      "expansion_cost_gold": 2.0
+    },
+    "llm_provider_token_window": {
+      "current_limit": 128000,
+      "unit": "tokens_per_minute",
+      "status": "nominal",
+      "expansion_cost_gold": 10.0
+    }
+  },
+  "active_expansions": []
+}
